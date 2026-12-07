@@ -6,7 +6,7 @@
     "url": "https://github.com/wshobson"
   },
   "metadata": {
-    "description": "Production-ready workflow orchestration with 83 marketplace plugins, 191 local specialized agents, and 155 local skills - optimized for granular installation and minimal token usage",
+    "description": "Production-ready workflow orchestration with 84 marketplace plugins, 191 local specialized agents, and 155 local skills - optimized for granular installation and minimal token usage",
     "version": "1.7.1"
   },
   "plugins": [
@@ -1041,6 +1041,29 @@
       "homepage": "https://github.com/Anasss/qa-orchestra",
       "license": "MIT",
       "category": "testing"
+    },
+    {
+      "name": "superegm",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/gsVAM/SuperEGM.git",
+        "path": "."
+      },
+      "description": "Spec-driven development workflow in one plugin \u2014 brainstorm, spec review, plan, plan review, file, wave, integrate. 23 skills and 14 reviewer/builder agents with a SessionStart hook that loads the workflow guide.",
+      "version": "1.3.0",
+      "author": {
+        "name": "gsVAM",
+        "url": "https://github.com/gsVAM"
+      },
+      "homepage": "https://github.com/gsVAM/SuperEGM",
+      "license": "Apache-2.0",
+      "category": "workflows",
+      "keywords": [
+        "spec-driven-development",
+        "design-review",
+        "tdd",
+        "workflow"
+      ]
     },
     {
       "name": "protect-mcp",
