@@ -391,5 +391,5 @@ See [Agent Skills](./agent-skills.md) for details on the 155 specialized skills.
 
 - [Agent Skills](./agent-skills.md) - Specialized knowledge packages
 - [Agent Reference](./agents.md) - Complete agent catalog
-- [Plugin Reference](./plugins.md) - All 83 marketplace plugins
+- [Plugin Reference](./plugins.md) - All 84 marketplace plugins
 - [Architecture](./architecture.md) - Design principles

@@ -1,6 +1,6 @@
 # Agentic Plugin Marketplace
 
-> Production-ready agentic workflow building blocks: **83 plugins**, **191 agents**,
+> Production-ready agentic workflow building blocks: **84 plugins**, **191 agents**,
 > **155 skills**, **102 commands** — built for Claude Code and consumed natively by
 > OpenAI Codex CLI, Cursor, OpenCode, Gemini CLI, and GitHub Copilot from a single Markdown source.
 
@@ -19,7 +19,7 @@ Pick your harness:
 
 ```bash
 /plugin marketplace add wshobson/agents
-/plugin install python-development          # or any of 83 plugins
+/plugin install python-development          # or any of 84 plugins
 ```
 
 [→ Full Claude Code setup, troubleshooting, and plugin catalog](docs/usage.md)
@@ -38,7 +38,7 @@ Setup details and per-harness gotchas: [docs/harnesses.md](docs/harnesses.md). G
 
 | | Count | What it is |
 |---|---:|---|
-| **Plugins** | 83 | Granular, single-purpose installable units (81 local + 2 external via git-subdir) |
+| **Plugins** | 84 | Granular, single-purpose installable units (81 local + 3 external via git-subdir) |
 | **Agents** | 191 | Domain experts (architecture, languages, infra, security, data, ML, docs, business, SEO) |
 | **Skills** | 155 | Modular knowledge packages with progressive disclosure (load when activated) |
 | **Commands** | 102 | Slash commands: scaffolding, security scans, test gen, infrastructure setup |
@@ -113,7 +113,7 @@ uv run plugin-eval certify path/to/skill
 
 Detail lives in `docs/`. Read in this order:
 
-- **[docs/plugins.md](docs/plugins.md)** — full catalog of all 83 plugins
+- **[docs/plugins.md](docs/plugins.md)** — full catalog of all 84 plugins
 - **[docs/agents.md](docs/agents.md)** — all 191 agents by category
 - **[docs/agent-skills.md](docs/agent-skills.md)** — 155 skills with progressive disclosure
 - **[docs/usage.md](docs/usage.md)** — commands, workflows, examples
